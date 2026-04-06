@@ -1,15 +1,24 @@
 <!DOCTYPE html>
 <html>
     <body>
-        <h1> JavaScript Variables</h1>
-        <p>sum of 2 numbers</p>
-        <p id="result"></p>
+        <h1>simple calculator</h1>
+        <p>perform basic arithmetic operations</p>
+        <p id="sum"></p>
+        <p id="sub"></p>
+        <p id="mul"></p>
+        <p id="div"></p>
         <script>
-            var a = 5;
-            var b = 10;
-            var sum = a + b;
-            document.getElementById("result").innerHTML = sum;
-            "the value of a is: " + a;
+            var num1 = 10;
+            var num2 = 5;
+            var sum = num1 + num2;
+            var sub = num1 - num2;
+            var mul = num1 * num2;
+            var div = num1 / num2;
+            document.getElementById("sum").innerHTML = "the sum is:" + sum;
+            document.getElementById("sub").innerHTML = "the difference is:" + sub;
+            document.getElementById("mul").innerHTML = "the product is:" + mul;
+            document.getElementById("div").innerHTML = "the quotient is:" + div;
+
         </script>
     </body>
 </html>
